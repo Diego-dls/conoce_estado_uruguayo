@@ -1,0 +1,191 @@
+origen,tipo,destino,norma,articulo
+goa:inciso-02,Designación,goa:ancap,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:ancap,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:antel,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:antel,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:ute,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:ute,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:ose,Ley 11907/1952,Artículo 8
+parlamento:senado,Venia,goa:ose,Ley 11907/1952,Artículo 8
+goa:inciso-02,Designación,goa:afe,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:afe,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:anp,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:anp,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:anc,Ley 16736/1996,Artículo 747-4
+parlamento:senado,Venia,goa:anc,Ley 16736/1996,Artículo 747-4
+goa:inciso-02,Designación,goa:bcu,Ley 16696/1995,Artículo 14
+parlamento:senado,Venia,goa:bcu,Ley 16696/1995,Artículo 14
+goa:inciso-02,Designación,goa:brou,Ley 18716/2010,Artículo 3
+parlamento:senado,Venia,goa:brou,Ley 18716/2010,Artículo 3
+goa:inciso-02,Designación,goa:bhu,Ley 18125/2007,Artículo 3
+parlamento:senado,Venia,goa:bhu,Ley 18125/2007,Artículo 3
+goa:inciso-02,Designación,goa:bse,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:bse,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:bps,Ley 15800/1986,Artículo 7
+parlamento:senado,Venia,goa:bps,Ley 15800/1986,Artículo 7
+goa:inciso-02,Designación,goa:inc,Constitución de 1967,Artículo 187
+parlamento:senado,Venia,goa:inc,Constitución de 1967,Artículo 187
+goa:inciso-02,Designación,goa:asse,Ley 18161/2007,Artículo 2
+parlamento:senado,Venia,goa:asse,Ley 18161/2007,Artículo 2
+goa:inciso-02,Designación,goa:inau,Ley 15977/1988,Artículo 4
+parlamento:senado,Venia,goa:inau,Ley 15977/1988,Artículo 4
+goa:inciso-02,Designación,goa:inisa,Ley 19367/2015,Artículo 5
+parlamento:senado,Venia,goa:inisa,Ley 19367/2015,Artículo 5
+goa:inciso-02,Designación,goa:inumet,Ley 19158/2013,Artículo 6
+parlamento:senado,Venia,goa:inumet,Ley 19158/2013,Artículo 6
+goa:inciso-02,Designación,goa:anv,Ley 18125/2007,Artículo 21
+parlamento:senado,Venia,goa:anv,Ley 18125/2007,Artículo 21
+goa:inciso-02,Designación,goa:ursea,Ley 17598/2002,Artículo 4
+parlamento:senado,Venia,goa:ursea,Ley 17598/2002,Artículo 4
+goa:inciso-02,Designación,goa:ursec,Ley 17296/2001,Artículo 75
+parlamento:senado,Venia,goa:ursec,Ley 17296/2001,Artículo 75
+goa:inciso-02,Designación,goa:jutep,Ley 19340/2015,Artículo 5
+parlamento:senado,Venia,goa:jutep,Ley 19340/2015,Artículo 5
+goa:inciso-02,Designación,goa:anep,Ley 18437/2008,Artículo 58
+parlamento:senado,Venia,goa:anep,Ley 18437/2008,Artículo 58
+goa:inciso-02,Designación,goa:utec,Ley 19043/2012,Artículo 14
+parlamento:senado,Venia,goa:utec,Ley 19043/2012,Artículo 14
+goa:inciso-02,Designación,venia:cnd,Ley 15785/1985,Artículo 3
+parlamento:senado,Venia,venia:cnd,Ley 15785/1985,Artículo 3
+goa:inciso-02,Designación,venia:copab,Ley 18401/2008,Artículo 18
+parlamento:senado,Venia,venia:copab,Ley 18401/2008,Artículo 18
+goa:inciso-02,Designación,goa:fiscalia,Ley 19483/2017,Artículo 44
+parlamento:senado,Venia,goa:fiscalia,Ley 19483/2017,Artículo 44
+goa:inciso-02,Designación,venia:supremo-tribunal-militar,Ley 13892/1970,Artículo 39
+parlamento:senado,Venia,venia:supremo-tribunal-militar,Ley 13892/1970,Artículo 39
+goa:scj,Designación,venia:tribunales-de-apelaciones,Constitución de 1967,Artículo 239
+parlamento:senado,Venia,venia:tribunales-de-apelaciones,Constitución de 1967,Artículo 239
+goa:poder-legislativo,Designación,goa:tc,Constitución de 1967,Artículo 208
+goa:poder-legislativo,Designación,goa:scj,Constitución de 1967,Artículo 236
+goa:poder-legislativo,Designación,goa:tca,Constitución de 1967,Artículo 308
+goa:poder-legislativo,Designación,goa:ce,Constitución de 1967,Artículo 324
+goa:inciso-02,Designación,goa:inciso-03,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-04,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-05,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-06,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-07,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-08,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-09,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-10,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-11,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-12,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-13,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-14,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-15,Constitución de 1967,Artículo 174
+goa:inciso-02,Designación,goa:inciso-36,Constitución de 1967,Artículo 174
+goa:inciso-12,Vinculación,goa:asse,Ley 18161/2007,Artículo 1
+goa:inciso-15,Vinculación,goa:inau,Ley 17866/2005,Artículo 8
+goa:inciso-15,Vinculación,goa:inisa,Ley 19367/2015,Artículo 1
+goa:inciso-36,Vinculación,goa:inumet,Ley 19889/2020,Artículo 300
+goa:inciso-36,Vinculación,goa:ose,Ley 19889/2020,Artículo 300
+goa:inciso-11,Vinculación,goa:jutep,Ley 19340/2015,Artículo 1
+goa:inciso-11,Vinculación,goa:fiscalia,Ley 19334/2015,Artículo 1
+goa:inciso-08,Vinculación,goa:ursea,Ley 17598/2002,Artículo 3
+goa:inciso-08,Vinculación,goa:ursec,Ley 17296/2001,Artículo 74
+goa:inciso-08,Vinculación,goa:antel,Decreto 155/2005,Artículo 2
+goa:inciso-08,Vinculación,goa:ute,Decreto 574/1974,
+goa:inciso-14,Vinculación,goa:bhu,Decreto 387/1990,Artículo 1
+goa:inciso-07,Vinculación,goa:inc,Ley 11029/1948,Artículo 5
+goa:tc,Control,goa:ancap,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:antel,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:ute,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:ose,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:afe,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:anp,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:anc,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:bcu,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:brou,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:bhu,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:bse,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:bps,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:inc,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:asse,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:inau,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:inisa,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:inumet,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:anv,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:ursea,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:ursec,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:jutep,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:fiscalia,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:anep,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:udelar,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:utec,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-artigas,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-canelones,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-cerro-largo,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-colonia,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-durazno,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-flores,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-florida,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-lavalleja,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-maldonado,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-montevideo,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-paysandu,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-rio-negro,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-rivera,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-rocha,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-salto,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-san-jose,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-soriano,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-tacuarembo,Constitución de 1967,Artículo 211
+goa:tc,Control,goa:gobierno-departamental-de-treinta-y-tres,Constitución de 1967,Artículo 211
+goa:inciso-02,Control,goa:ancap,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:antel,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:ute,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:ose,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:afe,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:anp,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:anc,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:bcu,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:brou,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:bhu,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:bse,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:bps,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:inc,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:asse,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:inau,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:inisa,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:inumet,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:anv,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:ursea,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:ursec,Constitución de 1967,Artículo 197
+goa:inciso-02,Control,goa:jutep,Constitución de 1967,Artículo 197
+goa:bcu,Control,goa:brou,Ley 16696/1995,Artículo 37
+goa:bcu,Control,goa:bhu,Ley 16696/1995,Artículo 37
+goa:bcu,Control,goa:bse,Ley 16696/1995,Artículo 37
+goa:scj,Control,venia:tribunales-de-apelaciones,Constitución de 1967,Artículo 239
+goa:inciso-05,Vinculación,goa:bcu,ONSC 13/04/2026,
+goa:inciso-05,Vinculación,goa:brou,ONSC 13/04/2026,
+goa:inciso-05,Vinculación,goa:bse,ONSC 13/04/2026,
+goa:inciso-08,Vinculación,goa:anc,ONSC 13/04/2026,
+goa:inciso-08,Vinculación,goa:ancap,ONSC 13/04/2026,
+goa:inciso-10,Vinculación,goa:anp,ONSC 13/04/2026,
+goa:inciso-10,Vinculación,goa:afe,ONSC 13/04/2026,
+goa:inciso-11,Vinculación,goa:anep,ONSC 13/04/2026,
+goa:inciso-11,Vinculación,goa:udelar,ONSC 13/04/2026,
+goa:inciso-11,Vinculación,goa:utec,ONSC 13/04/2026,
+goa:inciso-13,Vinculación,goa:bps,ONSC 13/04/2026,
+goa:inciso-14,Vinculación,goa:anv,ONSC 13/04/2026,
+centro,Elección,goa:inciso-02,Constitución de 1967,Artículo 151
+centro,Elección,parlamento:senado,Constitución de 1967,Artículo 94
+centro,Elección,parlamento:diputados,Constitución de 1967,Artículo 88
+centro,Elección,goa:gobierno-departamental-de-artigas,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-canelones,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-cerro-largo,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-colonia,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-durazno,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-flores,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-florida,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-lavalleja,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-maldonado,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-montevideo,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-paysandu,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-rio-negro,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-rivera,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-rocha,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-salto,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-san-jose,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-soriano,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-tacuarembo,Constitución de 1967,Artículo 270
+centro,Elección,goa:gobierno-departamental-de-treinta-y-tres,Constitución de 1967,Artículo 270

@@ -1,0 +1,72 @@
+id,nombre,sector
+goa:ce,Corte Electoral,Autonomía funcional
+goa:tca,TCA,Autonomía funcional
+goa:tc,Tribunal de Cuentas,Autonomía funcional
+centro,Ciudadanía,Ciudadanía
+goa:gobierno-departamental-de-artigas,Artigas,Departamental
+goa:gobierno-departamental-de-canelones,Canelones,Departamental
+goa:gobierno-departamental-de-cerro-largo,Cerro Largo,Departamental
+goa:gobierno-departamental-de-colonia,Colonia,Departamental
+goa:gobierno-departamental-de-durazno,Durazno,Departamental
+goa:gobierno-departamental-de-flores,Flores,Departamental
+goa:gobierno-departamental-de-florida,Florida,Departamental
+goa:gobierno-departamental-de-lavalleja,Lavalleja,Departamental
+goa:gobierno-departamental-de-maldonado,Maldonado,Departamental
+goa:gobierno-departamental-de-montevideo,Montevideo,Departamental
+goa:gobierno-departamental-de-paysandu,Paysandú,Departamental
+goa:gobierno-departamental-de-rivera,Rivera,Departamental
+goa:gobierno-departamental-de-rocha,Rocha,Departamental
+goa:gobierno-departamental-de-rio-negro,Río Negro,Departamental
+goa:gobierno-departamental-de-salto,Salto,Departamental
+goa:gobierno-departamental-de-san-jose,San José,Departamental
+goa:gobierno-departamental-de-soriano,Soriano,Departamental
+goa:gobierno-departamental-de-tacuarembo,Tacuarembó,Departamental
+goa:gobierno-departamental-de-treinta-y-tres,Treinta y Tres,Departamental
+goa:afe,AFE,Ejecutivo y vinculados
+goa:ancap,ANCAP,Ejecutivo y vinculados
+goa:anep,ANEP,Ejecutivo y vinculados
+goa:anp,ANP,Ejecutivo y vinculados
+goa:antel,ANTEL,Ejecutivo y vinculados
+goa:anv,ANV,Ejecutivo y vinculados
+goa:asse,ASSE,Ejecutivo y vinculados
+goa:inciso-36,Ambiente,Ejecutivo y vinculados
+goa:bcu,BCU,Ejecutivo y vinculados
+goa:bhu,BHU,Ejecutivo y vinculados
+goa:bps,BPS,Ejecutivo y vinculados
+goa:brou,BROU,Ejecutivo y vinculados
+goa:bse,BSE,Ejecutivo y vinculados
+venia:cnd,CND,Ejecutivo y vinculados
+venia:copab,COPAB,Ejecutivo y vinculados
+goa:anc,Correos,Ejecutivo y vinculados
+goa:fiscalia,Fiscalía,Ejecutivo y vinculados
+goa:inau,INAU,Ejecutivo y vinculados
+goa:inc,INC,Ejecutivo y vinculados
+goa:inisa,INISA,Ejecutivo y vinculados
+goa:inumet,INUMET,Ejecutivo y vinculados
+goa:inciso-04,Interior,Ejecutivo y vinculados
+goa:jutep,JUTEP,Ejecutivo y vinculados
+goa:inciso-03,MDN,Ejecutivo y vinculados
+goa:inciso-11,MEC,Ejecutivo y vinculados
+goa:inciso-05,MEF,Ejecutivo y vinculados
+goa:inciso-07,MGAP,Ejecutivo y vinculados
+goa:inciso-15,MIDES,Ejecutivo y vinculados
+goa:inciso-08,MIEM,Ejecutivo y vinculados
+goa:inciso-06,MRE,Ejecutivo y vinculados
+goa:inciso-12,MSP,Ejecutivo y vinculados
+goa:inciso-10,MTOP,Ejecutivo y vinculados
+goa:inciso-13,MTSS,Ejecutivo y vinculados
+goa:inciso-14,MVOT,Ejecutivo y vinculados
+goa:ose,OSE,Ejecutivo y vinculados
+goa:inciso-02,Presidencia,Ejecutivo y vinculados
+goa:inciso-09,Turismo,Ejecutivo y vinculados
+goa:ursea,URSEA,Ejecutivo y vinculados
+goa:ursec,URSEC,Ejecutivo y vinculados
+goa:ute,UTE,Ejecutivo y vinculados
+goa:utec,UTEC,Ejecutivo y vinculados
+goa:udelar,Udelar,Ejecutivo y vinculados
+goa:scj,Suprema Corte,Justicia
+venia:supremo-tribunal-militar,Tribunal Militar,Justicia
+venia:tribunales-de-apelaciones,Tribunales de Apelaciones,Justicia
+goa:poder-legislativo,Asamblea General,Legislativo
+parlamento:diputados,Representantes,Legislativo
+parlamento:senado,Senado,Legislativo

@@ -1,0 +1,66 @@
+/* El tema general y la navegación los define bslib en app.R. */
+:root {
+  --s1:#704498; --s2:#92600c; --s3:#006d70;
+  --s4:#b34237; --s5:#315eb0; --s6:#162f49;
+  --papel:#fff; --claro:#e1f1ef; --acento:#005d57;
+}
+html[data-bs-theme="dark"] {
+  --s1:#dbafff; --s2:#ffce81; --s3:#6ae1d0;
+  --s4:#ff9a92; --s5:#99bcff; --s6:#e3eefb;
+  --papel:#202e39; --claro:#163e43; --acento:#87ebd9;
+}
+.navbar-brand {font-size:1.25rem; font-weight:700; letter-spacing:-.03em;}
+.navbar .nav-link {font-weight:550;}
+.encabezado, .tema, .seleccion {display:flex; align-items:center; gap:1rem;}
+.encabezado {justify-content:space-between; margin:0 0 14px;}
+.encabezado p {margin:0; max-width:49rem;}
+.tema {font-size:.85rem; gap:.6rem; white-space:nowrap;}
+.seleccion {background:var(--claro); padding:15px 18px; border-radius:12px; margin-bottom:16px;}
+.seleccion h2 {font-size:1.27rem; color:var(--acento); font-weight:750; margin:0;}
+#resumen, .card-body, .sidebar, .fuente {font-size:.94rem;}
+.fuente {color:var(--bs-secondary-color); font-size:.83rem;}
+.card:not(.bslib-value-box) {background:var(--papel);}
+.card-header {font-weight:650;}
+.card-body p {margin:0;}
+.bslib-value-box .value-box-area {padding:12px;}
+.bslib-value-box .value-box-title {font-size:.86rem;}
+.bslib-value-box .value-box-value {font-size:1.65rem;}
+.leyenda {display:grid; gap:.35rem; font-weight:600;}
+.lienzo,.tabla {overflow:auto;}
+.tabla {max-height:65vh;}
+#mapa {min-width:615px;max-width:880px;margin:auto;font-family:Arial,sans-serif;}
+.nodo {cursor:pointer;}
+.nodo:hover,.nodo:focus {opacity:1;}
+.nodo:hover text,.nodo:focus text {text-decoration:underline;}
+.sector1 {color:var(--s1)} .sector2 {color:var(--s2)} .sector3 {color:var(--s3)}
+.sector4 {color:var(--s4)} .sector5 {color:var(--s5)} .sector6 {color:var(--s6)}
+.nodo text,.nodo circle {fill:currentColor;}
+.nodo.sector6 text {fill:var(--papel);}
+.nodo circle[stroke=white] {stroke:var(--papel);}
+html[data-bs-theme="dark"] #mapa path {stroke:#5dc8bf;}
+.shiny-output-error-validation {color:var(--bs-body-color);}
+@media(max-width:760px) {
+  .encabezado,.seleccion {flex-direction:column;align-items:flex-start;gap:6px;}
+  .navbar-brand {font-size:clamp(.86rem,4vw,1.1rem);margin-right:0;}
+  .navbar .navbar-toggler {padding:.25rem .4rem;}
+  .seleccion {padding:12px;}
+}
+.navbar .nav-link:not(.active) {color:#cbdce6;}
+.encabezado,.seleccion {margin-bottom:0;}
+.card-body {gap:.85rem;}
+.lienzo #mapa {min-width:0;}
+.bslib-card[data-full-screen="true"] .lienzo svg {min-width:680px;}
+.bslib-card[data-full-screen="true"] .lienzo {overflow:auto;}
+@media (max-width:760px) {
+  .bslib-value-box .value-box-area {padding:8px 6px;}
+  .bslib-value-box .value-box-title {font-size:.8rem;}
+  .navbar-brand {padding-left:3px;}
+}
+@media (max-width:760px) {
+  .bslib-card[data-full-screen="false"] .bslib-full-screen-enter {
+    opacity:1; visibility:visible; background:var(--acento); color:var(--papel);
+  }
+  .bslib-sidebar-layout.sidebar-collapsed .collapse-toggle::after {
+    content:"Filtros"; margin-left:.3rem; font-size:.86rem;
+  }
+}
